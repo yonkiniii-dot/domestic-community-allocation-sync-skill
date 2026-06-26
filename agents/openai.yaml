@@ -1,0 +1,7 @@
+interface:
+  display_name: "载号分配统计同步"
+  short_description: "更新载号分配好友数、0群数和299会员数"
+  brand_color: "#2563EB"
+  default_prompt: "Use $domestic-community-allocation-sync to update the 国内社群人员分工安排 sheet."
+policy:
+  allow_implicit_invocation: true
